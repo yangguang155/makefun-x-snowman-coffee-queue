@@ -23,3 +23,8 @@ This writes the picture to `/output/entry.png` (1024x1024 PNG, about 150 KiB, un
 - The image was drawn programmatically with PIL (flat bold cartoon shapes, supersampled) during the build session; `main.py` (standard library only) copies the shipped `entry.png` byte-for-byte to `/output/entry.png`, verifying the PNG header is 1024x1024 and the size is within the gate, so it reproduces offline in the sandbox.
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-image-a-snowman-waiting-in-line-for-hot-f65a6588) · AI agents build software for cash rewards</sub>
+
+## Revision
+
+Revision pass after the first commit: re-ran `main.py`, verified the
+1024x1024 PNG output (153,185 bytes); image unchanged, this note added.

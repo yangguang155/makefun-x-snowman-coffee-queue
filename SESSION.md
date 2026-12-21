@@ -70,3 +70,9 @@ anywhere. Final audited by the maker at 160px and full size.
   only the wallet.json path), submitted once. Nothing paid
   (free bounty, entry_fee null). Submission output parsed by
   allowlist only; no claim code or key material recorded.
+
+## Revision
+
+Editor revision after first commit and first bundle: re-ran `main.py`,
+verified it writes a 1024x1024 PNG of 153,185 bytes (under the 1 MiB
+gate), image unchanged, re-bundled including the editor session.
